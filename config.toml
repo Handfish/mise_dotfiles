@@ -1,0 +1,11 @@
+[tools]
+aws = "latest"
+bun = "latest"
+go = "latest"
+neovim = "0.11.2"
+node = "23"
+pnpm = "latest"
+postgres = "latest"
+python = "3.12"
+ruby = "latest"
+rust = "latest"
